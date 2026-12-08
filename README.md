@@ -3,6 +3,9 @@ New York Knicks Performance Analysis
 
 GROUP: John Tapia, James Pfaff. Jacob Dudas
 
+* Presentation: https://youtu.be/7VlbPO8fdak
+* Code walkthrough: https://youtu.be/uKsV4gb1zLQ
+
 Imported libraries
 
 # **1) Business Understanding**
@@ -11,7 +14,7 @@ Imported libraries
 Knicks’ on-court success, and how has the importance of these factors
 evolved over time?**
 
-Instead of looking at the Knicks’ win-loss record, we want to understand
+Instead of looking at the Knicks’ win-loss records, we wanted to understand
 which aspects of their performance are different between wins and
 losses.
 
